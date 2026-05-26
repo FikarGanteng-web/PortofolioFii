@@ -1,0 +1,237 @@
+```html
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio FikarGanteng</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans untuk tampilan modern -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;950&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-[#fffcf9] text-slate-800 selection:bg-orange-200 overflow-x-hidden">
+
+    <!-- Latar Belakang Estetika Senja Cerah di Pegunungan -->
+    <div class="fixed inset-0 z-0 pointer-events-none overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-orange-100 via-rose-50 to-white"></div>
+        <div class="absolute top-[10%] left-[50%] -translate-x-1/2 w-[80vw] h-[80vw] bg-orange-300/10 blur-[120px] rounded-full"></div>
+        
+        <!-- Siluet Danau & Gunung Lembut di Bagian Bawah -->
+        <div class="absolute bottom-0 w-full h-[40%] opacity-20">
+            <svg viewBox="0 0 1000 300" class="w-full h-full fill-indigo-200">
+                <path d="M0,300 L250,100 L500,220 L750,50 L1000,300 Z" />
+            </svg>
+        </div>
+    </div>
+
+    <!-- Navigasi Utama -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-500 bg-transparent py-8">
+        <div class="max-w-6xl mx-auto px-8 flex justify-between items-center">
+            <div class="text-2xl font-black tracking-tighter">
+                FIKAR<span class="text-orange-500">.GANTENG</span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-[11px] font-bold uppercase tracking-widest text-slate-400">
+                <a href="#home" class="hover:text-orange-500 transition-colors">Profil</a>
+                <a href="#skills" class="hover:text-orange-500 transition-colors">Teknologi</a>
+                <a href="#experience" class="hover:text-orange-500 transition-colors">Karier</a>
+                <a href="#contact" class="hover:text-orange-500 transition-colors">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SECTION 1: HERO -->
+    <section id="home" class="relative h-screen flex flex-col items-center justify-center text-center px-6 z-10">
+        <div class="animate-fade-in-up">
+            <div class="inline-flex items-center gap-2 mb-6 px-4 py-1.5 bg-orange-500/10 text-orange-600 rounded-full text-[10px] font-black uppercase tracking-[0.2em]">
+                <i data-lucide="zap" class="w-3 h-3"></i> Digital Portfolio
+            </div>
+            <h1 class="text-6xl md:text-8xl font-black mb-6 tracking-tight text-slate-900 leading-none">
+                Selamat Siang, <br />
+                Saya <span class="text-orange-500 italic">Fikar.</span>
+            </h1>
+            <p class="text-slate-500 text-lg md:text-xl max-w-2xl mx-auto font-medium leading-relaxed mb-10">
+                Seorang teknisi IT dengan minat mendalam pada infrastruktur jaringan dan otomasi sistem. Saya berfokus pada pembangunan fondasi digital yang andal.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 items-center justify-center">
+                <a href="#experience" class="px-10 py-4 bg-slate-900 text-white rounded-full font-bold hover:bg-orange-600 hover:shadow-[0_20px_40px_rgba(249,115,22,0.3)] hover:scale-105 transition-all duration-300 flex items-center gap-2 group">
+                    Lihat Pengalaman Saya 
+                    <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: SKILLS (Teknologi Utama) -->
+    <section id="skills" class="relative py-32 px-8 z-10">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-3xl font-black mb-4 uppercase tracking-tighter">Instrumen Teknologi</h2>
+            <p class="text-slate-400 font-medium mb-20">Perangkat dan sistem operasi utama yang saya gunakan untuk solusi IT.</p>
+            
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Cisco Card -->
+                <div class="group p-10 rounded-[35px] bg-white/50 border border-white backdrop-blur-md hover:bg-white hover:shadow-[0_30px_60px_rgba(4,159,217,0.15)] hover:-translate-y-2 transition-all duration-500 flex flex-col items-center">
+                    <div class="mb-6 transform transition-transform duration-500 group-hover:scale-110">
+                        <svg viewBox="0 0 24 24" class="w-14 h-14" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="#049fd9" d="M11 16.14V7.86l1-.57v9.42l-1-.57zm-2.5.58V7.28l1-.57v10l-1-.57zm-2.5.58V6.71l1-.57v11.14l-1-.57zm-2.5.58V6.13l1-.57v12.29l-1-.57zM1 19l1-.57V5.55l-1-.57V19zm12.5-2.28V7.28l1 .57v8.86l-1 .57zm2.5-.58V7.86l1 .57v7.71l-1 .57zm2.5-.58V8.44l1 .57v6.55l-1 .57zm2.5-.58V9.01l1 .57v5.41l-1 .57zM23 19l-1-.57V5.55l1-.57V19z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-black text-slate-900">Cisco</h3>
+                    <span class="text-[10px] font-bold uppercase text-orange-500 tracking-widest mt-1">Networking</span>
+                </div>
+
+                <!-- Mikrotik Card -->
+                <div class="group p-10 rounded-[35px] bg-white/50 border border-white backdrop-blur-md hover:bg-white hover:shadow-[0_30px_60px_rgba(238,42,45,0.15)] hover:-translate-y-2 transition-all duration-500 flex flex-col items-center">
+                    <div class="mb-6 transform transition-transform duration-500 group-hover:rotate-12">
+                        <svg viewBox="0 0 24 24" class="w-14 h-14" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="#ee2a2d" d="M12 0L2.1 5.7v12.6L12 24l9.9-5.7V5.7L12 0zm7.8 17.1l-7.8 4.5-7.8-4.5V6.9l7.8-4.5 7.8 4.5v10.2z"/>
+                            <path fill="#ee2a2d" opacity="0.6" d="M12 5.1L6.6 8.2v7.6l5.4 3.1 5.4-3.1V8.2L12 5.1zm3.6 10l-3.6 2.1-3.6-2.1V9.1L12 7l3.6 2.1v6z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-black text-slate-900">Mikrotik</h3>
+                    <span class="text-[10px] font-bold uppercase text-orange-500 tracking-widest mt-1">Routing</span>
+                </div>
+
+                <!-- Python Card -->
+                <div class="group p-10 rounded-[35px] bg-white/50 border border-white backdrop-blur-md hover:bg-white hover:shadow-[0_30px_60px_rgba(255,211,67,0.15)] hover:-translate-y-2 transition-all duration-500 flex flex-col items-center">
+                    <div class="mb-6 transform transition-transform duration-500 group-hover:scale-110">
+                        <svg viewBox="0 0 24 24" class="w-14 h-14" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="#3776AB" d="M11.97 2c-5.5 0-5.16 2.39-5.16 2.39L6.82 7h5.19v.76H5.06s-3.06.35-3.06 3.06c0 2.7 2.41 2.95 2.41 2.95h1.44v-2.03s-.03-2.42 2.38-2.42h4.75s2.35 0 2.35-2.32V6.16S15.42 2 11.97 2zm-3.41 1.29c.42 0 .76.34.76.76s-.34.76-.76.76-.76-.34-.76-.76.34-.76.76-.76z"/>
+                            <path fill="#FFD343" d="M12.03 22c5.5 0 5.16-2.39 5.16-2.39L17.18 17h-5.19v-.76h6.95s3.06-.35 3.06-3.06c0-2.7-2.41-2.95-2.41-2.95h-1.44v2.03s.03 2.42-2.38 2.42h-4.75s-2.35 0-2.35 2.32v3.87s-.09 4.16 3.36 4.16zm3.41-1.29c-.42 0-.76-.34-.76-.76s.34-.76.76-.76.76.34.76.76-.34.76-.76.76z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-black text-slate-900">Python</h3>
+                    <span class="text-[10px] font-bold uppercase text-orange-500 tracking-widest mt-1">Automation</span>
+                </div>
+
+                <!-- Debian Card -->
+                <div class="group p-10 rounded-[35px] bg-white/50 border border-white backdrop-blur-md hover:bg-white hover:shadow-[0_30px_60px_rgba(215,10,83,0.15)] hover:-translate-y-2 transition-all duration-500 flex flex-col items-center">
+                    <div class="mb-6 transform transition-transform duration-500 group-hover:scale-110">
+                        <svg viewBox="0 0 24 24" class="w-14 h-14" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="#D70A53" d="M12.015 2c-4.437 0-8.243 2.914-9.356 6.892-.355 1.258-.415 3.25-.03 4.542.84 2.81 2.62 5.097 5.14 6.577.818.474 1.765.86 2.063.86.088 0 .15-.178.14-.395-.01-.32-.236-.61-.83-.87-2.148-.95-3.804-2.887-4.524-5.285-.303-1.012-.34-2.812-.086-3.866.715-2.93 2.92-5.32 5.756-6.223 1.055-.333 3.193-.343 4.25-.02 2.7.834 4.887 2.915 5.86 5.584.28.77.34 1.15.34 2.144 0 1.554-.34 2.593-1.16 3.528-.86 1-2.115 1.488-3.418 1.328-1.554-.19-2.527-1.12-2.815-2.69-.14-.764.06-1.745.503-2.476.37-.6.82-.953 1.424-1.11.455-.12.592-.123 1.02-.023.364.085.495.146.73.342l.3.254-.15.344c-.263.606-.827 1.03-1.463 1.097-.47.052-.772-.03-.997-.272-.116-.123-.153-.2-.187-.417-.033-.217-.03-.232.065-.407.245-.452.88-.636 1.454-.424.464.174.65.65.465 1.18-.08.22-.05.23.085.034.4-.582.474-1.545.17-2.18-.323-.675-.95-1.074-1.682-1.074-.7 0-1.314.34-1.72.95-.56.843-.655 2.11-.233 3.106.39.917 1.22 1.583 2.227 1.785 1.225.244 2.5-.164 3.32-.98.784-.784 1.164-1.776 1.21-3.14.04-1.114-.065-1.73-.4-2.39-1.01-1.99-3.08-3.565-5.35-4.07-.482-.108-1.743-.173-2.222-.115z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-black text-slate-900">Debian</h3>
+                    <span class="text-[10px] font-bold uppercase text-orange-500 tracking-widest mt-1">Server OS</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: EXPERIENCE -->
+    <section id="experience" class="relative py-32 px-8 z-10 bg-white/40 border-y border-white shadow-inner">
+        <div class="max-w-4xl mx-auto">
+            <div class="flex items-center gap-4 mb-16">
+                <div class="w-10 h-10 rounded-xl bg-orange-500 flex items-center justify-center text-white">
+                    <i data-lucide="terminal" class="w-5 h-5"></i>
+                </div>
+                <h2 class="text-3xl font-black tracking-tight uppercase">Jejak Karier</h2>
+            </div>
+            
+            <div class="relative pl-8 border-l-2 border-orange-500/20 space-y-12">
+                <div class="relative group p-8 rounded-[30px] hover:bg-white transition-all duration-500 hover:shadow-[0_20px_50px_rgba(0,0,0,0.05)] shadow-black/5">
+                    <div class="absolute -left-[41px] top-10 w-5 h-5 rounded-full bg-orange-500 border-4 border-[#fffcf9] shadow-lg group-hover:scale-125 transition-transform"></div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between mb-4">
+                        <h3 class="text-2xl font-black text-slate-900 group-hover:text-orange-500 transition-colors">Teknisi IT (Internship/PKL)</h3>
+                        <span class="text-xs font-black text-orange-600 bg-orange-50 px-3 py-1 rounded-full uppercase tracking-wider">Masa PKL</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-slate-500 font-bold mb-4 uppercase text-xs tracking-widest">
+                        <i data-lucide="map-pin" class="w-4 h-4 text-orange-500"></i> PT. Bejana Kasih Karunia
+                    </div>
+                    <p class="text-slate-600 leading-relaxed font-medium italic border-l-4 border-slate-100 pl-6">
+                        "Saya pernah bekerja atau PKL di PT. BEJANA KASIH KARUNIA. Peran saya disana sebagai teknisi dalam bidang IT."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: CONTACT & SOCIAL MEDIA -->
+    <section id="contact" class="relative py-32 px-8 z-10">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-5xl font-black text-slate-950 mb-6 leading-tight">Hubungi Saya Untuk <br/><span class="text-orange-500">Kolaborasi.</span></h2>
+                    <p class="text-slate-500 text-lg font-medium mb-10">
+                        Saya selalu terbuka untuk diskusi profesional dan peluang kerja baru. Mari berdiskusi mengenai bagaimana saya bisa membantu infrastruktur IT Anda.
+                    </p>
+                    
+                    <!-- Tombol Sosial Media Berpaut Langsung -->
+                    <div class="grid grid-cols-2 gap-4">
+                        <!-- Instagram -->
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" 
+                           class="flex items-center justify-center gap-3 p-5 rounded-2xl bg-white shadow-sm border border-slate-100 text-slate-700 font-bold transition-all duration-300 hover:bg-rose-600 hover:text-white hover:-translate-y-1 hover:shadow-md">
+                            <i data-lucide="instagram" class="w-5 h-5"></i>
+                            <span class="text-xs uppercase tracking-widest">Instagram</span>
+                        </a>
+
+                        <!-- WhatsApp dengan Link QR Khusus Anda -->
+                        <a href="https://wa.me/qr/TTUJ4V6JK3SLN1" target="_blank" rel="noopener noreferrer" 
+                           class="flex items-center justify-center gap-3 p-5 rounded-2xl bg-white shadow-sm border border-slate-100 text-slate-700 font-bold transition-all duration-300 hover:bg-emerald-600 hover:text-white hover:-translate-y-1 hover:shadow-md">
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                            <span class="text-xs uppercase tracking-widest">WhatsApp</span>
+                        </a>
+
+                        <!-- TikTok -->
+                        <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" 
+                           class="flex items-center justify-center gap-3 p-5 rounded-2xl bg-white shadow-sm border border-slate-100 text-slate-700 font-bold transition-all duration-300 hover:bg-black hover:text-white hover:-translate-y-1 hover:shadow-md">
+                            <i data-lucide="globe" class="w-5 h-5"></i>
+                            <span class="text-xs uppercase tracking-widest">TikTok</span>
+                        </a>
+
+                        <!-- LinkedIn -->
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" 
+                           class="flex items-center justify-center gap-3 p-5 rounded-2xl bg-white shadow-sm border border-slate-100 text-slate-700 font-bold transition-all duration-300 hover:bg-blue-700 hover:text-white hover:-translate-y-1 hover:shadow-md">
+                            <i data-lucide="linkedin" class="w-5 h-5"></i>
+                            <span class="text-xs uppercase tracking-widest">LinkedIn</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Email Call-to-Action Card -->
+                <div class="p-12 rounded-[50px] bg-slate-950 text-white shadow-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-orange-500/20 rounded-full -mr-16 -mt-16 group-hover:scale-150 transition-transform duration-700"></div>
+                    <h4 class="text-3xl font-black mb-4 relative z-10">Ada Proyek IT?</h4>
+                    <p class="text-slate-400 mb-8 relative z-10 font-medium italic">"Mari kita bangun sistem yang lebih efisien bersama."</p>
+                    <a href="mailto:fikar@ganteng.com" class="inline-flex items-center justify-center gap-3 w-full py-5 bg-orange-500 hover:bg-white hover:text-orange-600 text-white rounded-2xl font-black transition-all duration-300 uppercase tracking-widest text-xs relative z-10">
+                        Kirim Pesan <i data-lucide="mail" class="w-4.5 h-4.5"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-20 text-center border-t border-slate-100 relative z-10">
+        <div class="text-[10px] font-black text-slate-300 uppercase tracking-[0.5em]">
+            FikarGanteng — Junior Portfolio 2024.
+        </div>
+    </footer>
+
+    <!-- Lucide Icons CDN Script -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        // Inisialisasi Lucide Icons agar semua ikon termuat dengan sempurna
+        lucide.createIcons();
+
+        // Efek transisi navigasi saat scroll (Glassmorphism effect)
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-white/70', 'backdrop-blur-xl', 'py-4', 'shadow-[0_10px_30px_rgba(0,0,0,0.03)]');
+                navbar.classList.remove('bg-transparent', 'py-8');
+            } else {
+                navbar.classList.remove('bg-white/70', 'backdrop-blur-xl', 'py-4', 'shadow-[0_10px_30px_rgba(0,0,0,0.03)]');
+                navbar.classList.add('bg-transparent', 'py-8');
+            }
+        });
+    </script>
+</body>
+</html>
+
+```
